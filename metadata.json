@@ -1,0 +1,7 @@
+{
+  "name": "VidaFlow",
+  "description": "A comprehensive health application to manage water/medicine reminders, track GPS-based workouts, monitor daily steps, and plan nutrition based on custom calorie goals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
